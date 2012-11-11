@@ -2,5 +2,4 @@
 
 ## Contents
 
-* [/pocoproject/poco/wiki/RoadMap](RoadMap) - POCO C++ Libraries Development Roadmap
-
+* [RoadMap](/pocoproject/poco/wiki/RoadMap) - POCO C++ Libraries Development Roadmap
