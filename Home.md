@@ -4,3 +4,4 @@
 ### Contents
 
 * [RoadMap](/pocoproject/poco/wiki/RoadMap) - POCO C++ Libraries Development Roadmap
+* [Supported Platforms](/pocoproject/poco/wiki/SupportedPlatforms)
