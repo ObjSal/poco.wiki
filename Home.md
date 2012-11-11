@@ -1,7 +1,6 @@
+## The POCO C++ Libraries Wiki ##
 
-# The POCO C++ Libraries Wiki #
 
-
-## Contents
+### Contents
 
 * [RoadMap](/pocoproject/poco/wiki/RoadMap) - POCO C++ Libraries Development Roadmap
