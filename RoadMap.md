@@ -1,12 +1,12 @@
 ## POCO C++ Libraries Development Roadmap
 
 
-### Release 1.4.5 (2012-11-12)
+### Release 1.4.5 (2012-11-19)
 
 This is a maintenance/bugfix release fixing the bugs reported for 1.4.4.
 
 
-### Release 1.5.1 (2012-12-10)
+### Release 1.5.1 (2012-12-17)
 
 This release fixes the known issues in 1.5.0
 
