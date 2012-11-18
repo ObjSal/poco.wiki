@@ -6,6 +6,11 @@
 This is a maintenance/bugfix release fixing the bugs reported for 1.4.4.
 
 
+### Release 1.4.6 (2013-01-28)
+
+This is the final release of the 1.4 series. Bugfixes, as well as updating embedded sqlite and zlib to their latest releases.
+
+
 ### Release 1.5.1 (2012-12-17)
 
 This release fixes the known issues in 1.5.0
