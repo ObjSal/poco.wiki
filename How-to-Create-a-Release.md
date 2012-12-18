@@ -67,3 +67,7 @@ Copy these two files to the GitHub downloads repository as well.
 
 Update the website with proper download links for the new release and add announcements for the release.
 Currently this has to be done by Applied Informatics.
+
+## 6. Update GitHub Master Branch And Tag Release
+
+Merge the release changes into the master branch (either from the develop branch, or a release-specific branch) and create a new tag (poco-1.5.1) for the release.
