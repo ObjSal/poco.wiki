@@ -1,1 +1,1 @@
-* [How To Release](/pocoproject/poco/wiki/HowToRelease) - How to create a release.
+* [How To Release](/pocoproject/poco/wiki/How-to-Create-a-Release) - How to create a release.
