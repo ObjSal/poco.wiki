@@ -13,9 +13,9 @@ can create proper links. Also, add a "Incompatible Changes and Possible Transiti
 section if there are any changes that break backwards compatibility or otherwise require attention.
 While you're at it, also update the platform notes (99150-WindowsPlatformNotes.page, etc.), Acknowledgements and CONTRIBUTORS if necessary. 
 
-## 2. Update VERSION
+## 2. Update VERSION, DLLVersion.rc and libversion
 
-Update the VERSION file (also in the repository root directory) with the correct version number (e.g., 1.5.1). This file will be used by the release script.
+Update the VERSION file (also in the repository root directory) with the correct version number (e.g., 1.5.1). This file will be used by the release script. Also, update the DLLVersion.rc resource file for Windows DLL builds and the libversion file (shared library version number).
 
 ## 3. Run The Release Script
 
