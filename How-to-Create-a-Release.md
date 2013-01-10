@@ -16,6 +16,7 @@ While you're at it, also update the platform notes (99150-WindowsPlatformNotes.p
 ## 2. Update VERSION, DLLVersion.rc and libversion
 
 Update the VERSION file (also in the repository root directory) with the correct version number (e.g., 1.5.1). This file will be used by the release script. Also, update the DLLVersion.rc resource file for Windows DLL builds and the libversion file (shared library version number).
+While at it, make sure that Poco/Version.h also has the correct version number.
 
 ## 3. Run The Release Script
 
