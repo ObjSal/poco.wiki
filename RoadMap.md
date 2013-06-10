@@ -11,12 +11,12 @@ This is the final release of the 1.4 series. Bugfixes, as well as updating embed
 This release fixes the known issues in 1.5.0 and adds some optimizations.
 
 
-### Release 1.5.2 (2013-03-25)
+### Release 1.5.2 (2013-06-17)
 
 This release fixes the known issues in 1.5.1 and adds some optimizations.
 
 
-### Release 1.6.0 (2013-06-24)
+### Release 1.6.0 (2013-08-05)
 
 Stable release after 1.5 development releases testing and bugfixes.
 
