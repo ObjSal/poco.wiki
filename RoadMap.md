@@ -18,7 +18,7 @@ This release fixes the known issues in 1.5.1 and adds some optimizations.
 
 ### Release 1.5.3 (2014-01-20)
 
-This release fixes the known issues in 1.5.1 and adds some optimizations.
+This release fixes the known issues in 1.5.2, revamps test and build system.
 
 
 ### Release 1.6.0 (2014-03-17)
