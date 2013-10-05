@@ -16,12 +16,17 @@ This release fixes the known issues in 1.5.0 and adds some optimizations.
 This release fixes the known issues in 1.5.1 and adds some optimizations.
 
 
-### Release 1.6.0 (2013-12-23)
+### Release 1.5.3 (2014-01-20)
+
+This release fixes the known issues in 1.5.1 and adds some optimizations.
+
+
+### Release 1.6.0 (2014-03-17)
 
 Stable release after 1.5 development releases testing and bugfixes.
 
 
-### Release 2.0.0 (2014-03-24)
+### Release 2.0.0 (2014-07-21)
 
 - Major restructuring/cleanup.
 - Alignment with C++11.
