@@ -1,4 +1,3 @@
-
     Platform                  Toolchain                 Status
     -----------------------------------------------------------------------------
     Windows XP/Vista/7        Visual Studio .NET 2003   supported (32 bit only)
@@ -10,13 +9,14 @@
                               MinGW/GCC 4.5.0           experimental
     Mac OS X 10.5             GCC 4.0.1                 supported (32 and 64 bit)
     Mac OS X 10.6-10.8        GCC 4.2.1                 supported (32 and 64 bit)
-                              Clang 3.1                 supported (32 and 64 bit)
+                              Apple Clang 3.1 - 5.0     supported (32 and 64 bit)
     Linux glibc               GCC 3.5.x                 supported (32 and 64 bit)
                               GCC 4.0.x                 supported (32 and 64-bit)
                               GCC 4.1.x                 supported (32 and 64-bit)
                               GCC 4.2.x                 supported (32 and 64-bit)
                               GCC 4.3.x                 supported (32 and 64-bit)
                               GCC 4.4.x                 supported (32 and 64-bit)
+                              GCC 4.6.x                 supported (32 and 64-bit)
     Linux uClibc              GCC 4.1.x                 supported
                               GCC 4.3.x                 supported
     Solaris 9/10              Sun C++ 5.8               supported
