@@ -3,7 +3,7 @@
 
 ### Contents
 
-* [BuildStatus](/pocoproject/poco/wiki/Build-Status) - POCO C++ Libraries Build Status
+* [BuildStatus](/pocoproject/poco/wiki/Build-Status) - POCO C++ Libraries Build Status (TeamCity)
 * [RoadMap](/pocoproject/poco/wiki/RoadMap) - The POCO C++ Libraries Development Roadmap.
 * [Supported Platforms](/pocoproject/poco/wiki/SupportedPlatforms) - What platforms POCO currently runs on.
 * [Project Ideas](/pocoproject/poco/wiki/ProjectIdeas) - POCO-related projects we'd like to do.
