@@ -1,2 +1,7 @@
-* POCO C++ Libraries on Ubuntu 12.04 (gcc 4.6.3): ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_linux_ubuntu1204_gcc_64/statusIcon)
-
+# POCO C++ Libraries develop branch
+* Ubuntu 12.04 (gcc 4.6.3): ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_linux_ubuntu1204_gcc_64/statusIcon)
+* OS X Lion (clang): ![Build Status](https://teamcity.appinf.com/app/rest/builds/poco_develop_osx_lion_clang/statusIcon)
+* Visual C++ 2008 32-bit: ![Build Status](https://teamcity.appinf.com/app/rest/builds/poco_develop_win_vs2008_32/statusIcon)
+* Visual C++ 2008 64-bit: ![Build Status](https://teamcity.appinf.com/app/rest/builds/poco_develop_win_vs2008_64/statusIcon)
+* Visual C++ 2012 32-bit: ![Build Status](https://teamcity.appinf.com/app/rest/builds/poco_develop_win_vs2012_32/statusIcon)
+* Visual C++ 2012 64-bit: ![Build Status](https://teamcity.appinf.com/app/rest/builds/poco_develop_win_vs2012_64/statusIcon)
