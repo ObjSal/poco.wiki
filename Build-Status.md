@@ -1,4 +1,4 @@
-# develop branch
+### develop branch
 TeamCity server build status summary:
 * Ubuntu 12.04 (gcc 4.6.3): ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_linux_ubuntu1204_gcc_64/statusIcon)
 * OS X Lion (clang): ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_osx_lion_clang/statusIcon)
