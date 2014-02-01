@@ -16,17 +16,17 @@ This release fixes the known issues in 1.5.0 and adds some optimizations.
 This release fixes the known issues in 1.5.1 and adds some optimizations.
 
 
-### Release 1.5.3 (2014-02-17)
+### <a href="https://github.com/pocoproject/poco/issues?milestone=7">Release 1.5.3 (2014-02-17)</a>
 
 This release fixes the known issues in 1.5.2, revamps test and build system.
 
 
-### Release 1.6.0 (2014-04-21)
+### <a href="https://github.com/pocoproject/poco/issues?milestone=6">Release 1.6.0 (2014-04-21)</a>
 
 Stable release after 1.5 development releases testing and bugfixes.
 
 
-### Release 2.0.0 (2014-07-21)
+### <a href="https://github.com/pocoproject/poco/issues?milestone=4">Release 2.0.0 (2014-07-21)</a>
 
 - Major restructuring/cleanup.
 - Alignment with C++11.
