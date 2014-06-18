@@ -1,4 +1,4 @@
-Plans and ideas for POCO 2.0.
+Plans and ideas for POCO 2.0. This is a work in progress.
 
 The general goal for POCO 2.0 is to use as many C++1x features as possible, while still maintaining a good degree of backwards compatibility. We may sacrifice some backwards compatibility, but it should be possible to bring existing code based on 1.x to 2.0 without too much effort.
 
