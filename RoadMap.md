@@ -24,3 +24,5 @@ Stable release after 1.5 development releases testing and bugfixes.
 - Remove all raw pointers from interfaces
 
 As a result this will only work with C++11 compliant compilers, so the last 1.x release will be supported for some time in parallel.
+
+See [[POCO 2.0]]
