@@ -72,3 +72,14 @@ Currently this has to be done by Applied Informatics.
 ## 6. Update GitHub Master Branch And Tag Release
 
 Merge the release changes into the master branch (either from the develop branch, or a release-specific branch) and create a new tag (poco-1.5.1) for the release.
+
+In most cases, you can simply merge the develop branch into the master branch, e.g.:
+
+    git checkout master
+    git merge develop
+    git push origin master
+
+The release should be tagged on the master branch:
+
+    git tag -a poco-1.5.1-release -m 'Release 1.5.1'
+    git push origin master --tags
