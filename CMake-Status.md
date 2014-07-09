@@ -15,7 +15,7 @@ The columns have the follwing meenings:
 | CppParser                      | no | ? | ? |
 | CppUnit                        | no | ? | ? |
 | CppUnit/WinTestRunner          | no | ? | ? |
-| Crypto                         | ? | ? | ? |
+| Crypto                         | yes | ? | ? |
 | Data                           | yes | ? | ? |
 | Data/SQLite                    | yes | ? | ? |
 | Data/MySQL                     | ? | ? | ? |
@@ -31,8 +31,8 @@ The columns have the follwing meenings:
 | PocoDoc                        | ? | ? | ? |
 | ProGen                         | ? | ? | ? |
 | SevenZip                       | ? | ? | ? |
-| Util                           | ? | ? | ? |
+| Util                           | yes | ? | ? |
 | XML                            | yes | ? | ? |
-| Zip                            | ? | ? | ? |
+| Zip                            | yes | ? | ? |
 
 
