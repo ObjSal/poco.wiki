@@ -25,11 +25,11 @@ The columns have the follwing meenings:
 | MongoDB                        | yes | ? | ? |
 | Net                            | yes | ? | ? |
 | NetSSL_OpenSSL                 | yes | ? | ? |
-| PageCompiler                   | ? | ? | ? |
-| PageCompiler/File2Page         | ? | ? | ? |
-| PDF                            | ? | ? | ? |
-| PocoDoc                        | ? | ? | ? |
-| ProGen                         | ? | ? | ? |
+| PageCompiler                   | no | ? | ? |
+| PageCompiler/File2Page         | no | ? | ? |
+| PDF                            | yes | ? | ? |
+| PocoDoc                        | no | ? | ? |
+| ProGen                         | no | ? | ? |
 | SevenZip                       | yes | ? | ? |
 | Util                           | yes | ? | ? |
 | XML                            | yes | ? | ? |
