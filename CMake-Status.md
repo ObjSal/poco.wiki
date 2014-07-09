@@ -21,7 +21,7 @@ The columns have the follwing meenings:
 | Data/MySQL                     | ? | ? | ? |
 | Data/ODBC                      | ? | ? | ? |
 | Foundation                     | ? | ? | ? |
-| JSON                           | ? | ? | ? |
+| JSON                           | yes | ? | ? |
 | MongoDB                        | yes | ? | ? |
 | Net                            | yes | ? | ? |
 | NetSSL_OpenSSL                 | yes | ? | ? |
