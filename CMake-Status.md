@@ -30,7 +30,7 @@ The columns have the follwing meenings:
 | PDF                            | ? | ? | ? |
 | PocoDoc                        | ? | ? | ? |
 | ProGen                         | ? | ? | ? |
-| SevenZip                       | ? | ? | ? |
+| SevenZip                       | yes | ? | ? |
 | Util                           | yes | ? | ? |
 | XML                            | yes | ? | ? |
 | Zip                            | yes | ? | ? |
