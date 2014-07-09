@@ -13,13 +13,13 @@ The columns have the follwing meenings:
 | ------------------------------ |:---------------------:|:------:|:--------:|
 | ApacheConnector                | ? | ? | ? |
 | CppParser                      | no | ? | ? |
-| CppUnit                        | no | ? | ? |
+| CppUnit                        | yes | ? | ? |
 | CppUnit/WinTestRunner          | no | ? | ? |
 | Crypto                         | yes | ? | ? |
 | Data                           | yes | ? | ? |
 | Data/SQLite                    | yes | ? | ? |
-| Data/MySQL                     | ? | ? | ? |
-| Data/ODBC                      | ? | ? | ? |
+| Data/MySQL                     | yes | ? | ? |
+| Data/ODBC                      | yes | ? | ? |
 | Foundation                     | ? | ? | ? |
 | JSON                           | yes | ? | ? |
 | MongoDB                        | yes | ? | ? |
