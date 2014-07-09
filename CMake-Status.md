@@ -1,0 +1,38 @@
+The following table summarizes the CMake status of all Poco components
+
+**This is work in progress**
+
+The columns have the follwing meenings:
+
+* Filelist complete: If all source files are included in the cmake build
+* Tests: If the components tests are CMake enabled
+* Samples: If the components samples are CMake enabled
+
+
+| Component                      | Filelist complete     | Tests  | Samples  |
+| ------------------------------ |:---------------------:|:------:|:--------:|
+| ApacheConnector                | ? | ? | ? |
+| CppParser                      | no | ? | ? |
+| CppUnit                        | no | ? | ? |
+| CppUnit/WinTestRunner          | no | ? | ? |
+| Crypto                         | ? | ? | ? |
+| Data                           | yes | ? | ? |
+| Data/SQLite                    | yes | ? | ? |
+| Data/MySQL                     | ? | ? | ? |
+| Data/ODBC                      | ? | ? | ? |
+| Foundation                     | ? | ? | ? |
+| JSON                           | ? | ? | ? |
+| MongoDB                        | yes | ? | ? |
+| Net                            | yes | ? | ? |
+| NetSSL_OpenSSL                 | yes | ? | ? |
+| PageCompiler                   | ? | ? | ? |
+| PageCompiler/File2Page         | ? | ? | ? |
+| PDF                            | ? | ? | ? |
+| PocoDoc                        | ? | ? | ? |
+| ProGen                         | ? | ? | ? |
+| SevenZip                       | ? | ? | ? |
+| Util                           | ? | ? | ? |
+| XML                            | yes | ? | ? |
+| Zip                            | ? | ? | ? |
+
+
