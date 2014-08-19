@@ -35,4 +35,6 @@ The columns have the follwing meenings:
 | XML                            | yes | ? | ? |
 | Zip                            | yes | ? | ? |
 
+# Related Issues
 
+* https://github.com/pocoproject/poco/issues/378
