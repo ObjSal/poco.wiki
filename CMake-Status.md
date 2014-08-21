@@ -31,9 +31,9 @@ The columns have the follwing meenings:
 | PocoDoc                        | no | - | - |
 | ProGen                         | no | - | - |
 | SevenZip                       | yes | yes | - |
-| Util                           | yes | ? | ? |
-| XML                            | yes | ? | ? |
-| Zip                            | yes | ? | ? |
+| Util                           | yes | yes | yes |
+| XML                            | yes | yes | yes |
+| Zip                            | yes | yes | yes |
 
 # Related Issues
 
