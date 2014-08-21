@@ -16,10 +16,10 @@ The columns have the follwing meenings:
 | CppUnit                        | yes | - | - |
 | CppUnit/WinTestRunner          | yes | - | - |
 | Crypto                         | yes | yes | yes |
-| Data                           | yes | ? | ? |
-| Data/SQLite                    | yes | ? | ? |
-| Data/MySQL                     | yes | ? | ? |
-| Data/ODBC                      | yes | ? | ? |
+| Data                           | yes | yes | yes |
+| Data/SQLite                    | yes | yes | - |
+| Data/MySQL                     | yes | yes | - |
+| Data/ODBC                      | yes | yes | - |
 | Foundation                     | ? | ? | ? |
 | JSON                           | yes | ? | ? |
 | MongoDB                        | yes | ? | ? |
