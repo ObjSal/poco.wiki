@@ -12,10 +12,10 @@ The columns have the follwing meenings:
 | Component                      | Filelist complete     | Tests  | Samples  |
 | ------------------------------ |:---------------------:|:------:|:--------:|
 | ApacheConnector                | yes | - | yes |
-| CppParser                      | no | ? | ? |
-| CppUnit                        | yes | ? | ? |
-| CppUnit/WinTestRunner          | no | ? | ? |
-| Crypto                         | yes | ? | ? |
+| CppParser                      | no | no | - |
+| CppUnit                        | yes | - | - |
+| CppUnit/WinTestRunner          | yes | - | - |
+| Crypto                         | yes | yes | yes |
 | Data                           | yes | ? | ? |
 | Data/SQLite                    | yes | ? | ? |
 | Data/MySQL                     | yes | ? | ? |
