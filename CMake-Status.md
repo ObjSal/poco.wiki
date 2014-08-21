@@ -11,7 +11,7 @@ The columns have the follwing meenings:
 
 | Component                      | Filelist complete     | Tests  | Samples  |
 | ------------------------------ |:---------------------:|:------:|:--------:|
-| ApacheConnector                | ? | ? | ? |
+| ApacheConnector                | yes | - | yes |
 | CppParser                      | no | ? | ? |
 | CppUnit                        | yes | ? | ? |
 | CppUnit/WinTestRunner          | no | ? | ? |
