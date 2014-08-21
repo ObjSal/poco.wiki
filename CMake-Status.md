@@ -20,10 +20,10 @@ The columns have the follwing meenings:
 | Data/SQLite                    | yes | yes | - |
 | Data/MySQL                     | yes | yes | - |
 | Data/ODBC                      | yes | yes | - |
-| Foundation                     | ? | ? | ? |
-| JSON                           | yes | ? | ? |
-| MongoDB                        | yes | ? | ? |
-| Net                            | yes | ? | ? |
+| Foundation                     | yes | yes | yes |
+| JSON                           | yes | yes | yes |
+| MongoDB                        | yes | yes | yes |
+| Net                            | yes | yes | yes |
 | NetSSL_OpenSSL                 | yes | ? | ? |
 | PageCompiler                   | no | ? | ? |
 | PageCompiler/File2Page         | no | ? | ? |
