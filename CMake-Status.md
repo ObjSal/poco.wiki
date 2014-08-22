@@ -38,3 +38,7 @@ The columns have the follwing meenings:
 # Related Issues
 
 * https://github.com/pocoproject/poco/issues/378
+
+# TODO
+
+* Add PocoConfig.cmake.in and PocoVersionConfig.cmake.in for support of external libraries (See: https://github.com/Kitware/VTK/blob/master/CMake/VTKConfig.cmake.in)
