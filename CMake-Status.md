@@ -25,6 +25,7 @@ The columns have the follwing meenings:
 | MongoDB                        | yes | yes | yes |
 | Net                            | yes | yes | yes |
 | NetSSL_OpenSSL                 | yes | yes | yes |
+| NetSSL_Win                     | yes | ? | ? |
 | PageCompiler                   | no | no | - |
 | PageCompiler/File2Page         | no | - | - |
 | PDF                            | yes | yes | yes |
