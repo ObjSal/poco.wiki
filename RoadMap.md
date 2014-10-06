@@ -6,9 +6,9 @@
 This is (now really) the final release of the 1.4 series. Bugfixes, some minor new features (PBKDF2) as well as updating embedded sqlite and zlib to their latest releases. Visual Studio 2013 and Windows Embedded Compact 2013 support.
 
 
-### <a href="https://github.com/pocoproject/poco/issues?milestone=7">Release 1.5.3 (2014-06-30)</a>
+### <a href="https://github.com/pocoproject/poco/issues?milestone=9">Release 1.5.4 (2014-10-13)</a>
 
-This release fixes the known issues in 1.5.2, revamps test and build system. Some minor new features (PBKDF2) as well as updating embedded sqlite and zlib to their latest releases. Visual Studio 2013 and Windows Embedded Compact 2013 support.
+This release fixes issues found in 1.5.3. Last 1.5.x release before 1.6.0
 
 
 ### <a href="https://github.com/pocoproject/poco/issues?milestone=6">Release 1.6.0 (2014-10-06)</a>
