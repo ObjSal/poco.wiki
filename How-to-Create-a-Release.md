@@ -81,5 +81,10 @@ In most cases, you can simply merge the develop branch into the master branch, e
 
 The release should be tagged on the master branch:
 
-    git tag -a poco-1.5.1-release -m 'Release 1.5.1'
+    git tag -a poco-1.5.4-release -m 'Release 1.5.4'
+    git push origin master --tags
+
+If you need to change the tag to incorporate last-minute changes, you can do that with:
+
+    git tag -f -a poco-1.5.4-release -m 'Release 1.5.4'
     git push origin master --tags
