@@ -11,12 +11,12 @@ This is (now really) the final release of the 1.4 series. Bugfixes, some minor n
 This release fixes issues found in 1.5.3. Last 1.5.x release before 1.6.0
 
 
-### <a href="https://github.com/pocoproject/poco/issues?milestone=6">Release 1.6.0 (2014-10-06)</a>
+### <a href="https://github.com/pocoproject/poco/issues?milestone=6">Release 1.6.0 (2014-12-22)</a>
 
 Stable release after 1.5 development releases testing and bugfixes.
 
 
-### <a href="https://github.com/pocoproject/poco/issues?milestone=4">Release 2.0.0 (2015-xx-xx)</a>
+### <a href="https://github.com/pocoproject/poco/issues?milestone=4">Release 2.0.0 (2015-02-21)</a>
 
 - Major restructuring/cleanup.
 - Alignment with C++11.
