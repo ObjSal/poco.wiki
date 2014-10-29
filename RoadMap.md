@@ -19,11 +19,9 @@ Will include final Crypto_Win and NetSSL_Win libraries (via GitHub).
 
 ### <a href="https://github.com/pocoproject/poco/issues?milestone=4">Release 2.0.0 (2015-02-21)</a>
 
-- Major restructuring/cleanup.
-- Alignment with C++11.
-- Remove all POCO features that duplicate/replace C++11 features.
-- Remove all raw pointers from interfaces
+- Alignment with C++11. Will require C++11 compiler.
+- Implement POCO features that duplicate C++11 features in terms of C++11 features.
 
-As a result this will only work with C++11 compliant compilers, so the last 1.x release will be supported for some time in parallel.
+Since 2.0 will require a C++11 compiler, 1.6.x releases will be maintained for some time in parallel.
 
 See [[POCO 2.0]]
