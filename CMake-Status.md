@@ -36,6 +36,19 @@ The columns have the follwing meenings:
 | XML                            | yes | yes | yes |
 | Zip                            | yes | yes | yes |
 
+# CMake versions
+
+| Distribution              | Version   |
+|---------------------------|-----------|
+| Ubuntu 12.04 LTS          | 2.8.7     |
+| Ubuntu 14.04 LTS          | 2.8.12.2  |
+| Debian Squzeeze           | 2.8.2     |
+| Debian Squeeze            | 2.8.9     |
+| Debian Wheezy             | 2.8.9     |
+| Debian Wheezy (Backport)  | 2.8.11.1  |
+| Archlinux                 | 3.0.2     |
+| Yocto                     | 2.8.12.2  |
+
 # Related Issues
 
 * https://github.com/pocoproject/poco/issues/378
