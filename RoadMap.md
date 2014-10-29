@@ -14,6 +14,7 @@ This release fixes issues found in 1.5.3. Last 1.5.x release before 1.6.0
 ### <a href="https://github.com/pocoproject/poco/issues?milestone=6">Release 1.6.0 (2014-12-22)</a>
 
 Stable release after 1.5 development releases testing and bugfixes.
+Will include final Crypto_Win and NetSSL_Win libraries (via GitHub).
 
 
 ### <a href="https://github.com/pocoproject/poco/issues?milestone=4">Release 2.0.0 (2015-02-21)</a>
