@@ -1,12 +1,12 @@
 ## POCO C++ Libraries Development Roadmap
 
 
-### Release 1.4.7 (2014-10-22)
+### Release 1.4.7 (2014-10-22, done)
 
 This is (now really) the final release of the 1.4 series. Bugfixes, some minor new features (PBKDF2) as well as updating embedded sqlite and zlib to their latest releases. Visual Studio 2013 and Windows Embedded Compact 2013 support.
 
 
-### <a href="https://github.com/pocoproject/poco/issues?milestone=9">Release 1.5.4 (2014-10-22)</a>
+### <a href="https://github.com/pocoproject/poco/issues?milestone=9">Release 1.5.4 (2014-10-22, done)</a>
 
 This release fixes issues found in 1.5.3. Last 1.5.x release before 1.6.0
 
