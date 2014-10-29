@@ -1,1 +1,2 @@
+* [Coding Style Guide] (http://www.appinf.com/download/CppCodingStyleGuide.pdf) - Coding style used in POCO 
 * [How To Release](/pocoproject/poco/wiki/How-to-Create-a-Release) - How to create a release.
