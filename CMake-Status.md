@@ -12,7 +12,7 @@ The columns have the follwing meenings:
 | Component                      | Filelist complete     | Tests  | Samples  |
 | ------------------------------ |:---------------------:|:------:|:--------:|
 | ApacheConnector                | yes | - | yes |
-| CppParser                      | no | no | - |
+| CppParser                      | yes | yes | - |
 | CppUnit                        | yes | - | - |
 | CppUnit/WinTestRunner          | yes | - | - |
 | Crypto                         | yes | yes | yes |
@@ -29,7 +29,7 @@ The columns have the follwing meenings:
 | PageCompiler                   | no | no | - |
 | PageCompiler/File2Page         | no | - | - |
 | PDF                            | yes | yes | yes |
-| PocoDoc                        | no | - | - |
+| PocoDoc                        | yes | - | - |
 | ProGen                         | no | - | - |
 | SevenZip                       | yes | yes | - |
 | Util                           | yes | yes | yes |
