@@ -5,16 +5,16 @@ Please contact [Applied Informatics](http://www.appinf.com/contact.html) if you 
 Following is a list of proposed features looking for a sponsor. However, feel free to propose other features as well.
 
 
-# Zip Library: Support 64-bit ZIP extensions
+### Zip Library: Support 64-bit ZIP extensions
 
 The current Zip library implementation does not support the ZIP 64-bit extensions. These should be implemented, along with some other improvements in the Zip library.
 
 
-# Data connector for Oracle
+### Data connector for Oracle
 
 A native Data backend for talking to Oracle databases.
 
 
-* Asynchronous I/O
+### Asynchronous I/O
 
 Asynchronous I/O support in POCO for highly scalable network server applications, comparable to boost asio or libuv, but well integrated into POCO.
