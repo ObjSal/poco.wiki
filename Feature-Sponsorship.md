@@ -18,3 +18,6 @@ A native Data backend for talking to Oracle databases.
 ### Asynchronous I/O
 
 Asynchronous I/O support in POCO for highly scalable network server applications, comparable to boost asio or libuv, but well integrated into POCO.
+
+
+Some more ideas can be found [here](/pocoproject/poco/wiki/ProjectIdeas).
