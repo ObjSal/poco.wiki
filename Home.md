@@ -9,3 +9,4 @@
 * [Project Ideas](/pocoproject/poco/wiki/ProjectIdeas) - POCO-related projects we'd like to do.
 * [WinRT Port](/pocoproject/poco/wiki/WinRT-Port) - Status of the WinRT port project.
 * [How Tos](/pocoproject/poco/wiki/How-To's-for-Contributors) - How To's for contributors.
+* [Feature Sponsorship](/pocoproject/poco/wiki/Feature-Sponsorship) - Help funding POCO.
