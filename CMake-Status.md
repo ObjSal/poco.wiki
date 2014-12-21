@@ -26,8 +26,8 @@ The columns have the follwing meenings:
 | Net                            | yes | yes | yes |
 | NetSSL_OpenSSL                 | yes | yes | yes |
 | NetSSL_Win                     | yes | ? | ? |
-| PageCompiler                   | no | no | - |
-| PageCompiler/File2Page         | no | - | - |
+| PageCompiler                   | yes | yes | - |
+| PageCompiler/File2Page         | yes | - | - |
 | PDF                            | yes | yes | yes |
 | PocoDoc                        | yes | - | - |
 | ProGen                         | no | - | - |
