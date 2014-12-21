@@ -60,3 +60,4 @@ The columns have the follwing meenings:
 # TODO
 
 * Add PocoConfig.cmake.in and PocoVersionConfig.cmake.in for support of external libraries (See: https://github.com/Kitware/VTK/blob/master/CMake/VTKConfig.cmake.in)
+* Target 2.8.12 instead of 3.x as the minimal version as this is the most used.
