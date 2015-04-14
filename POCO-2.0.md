@@ -14,4 +14,4 @@ not delay the 2.0 release any longer.
 * Make the DOM API in the PocoXML library use Poco::AutoPtr consistently. This will certainly break backwards compatibility, but the existing design needs to change.
 * Maybe split up the Foundation library into smaller pieces. E.g., logging stuff could go into a separate library.
 
-The current (June 2014) plan is to create a new branch ("develop2") based on develop for initial development, and at some point merge back to develop and continue there.
+The current (June 2015) plan is to create a new branch ("develop2") based on develop for initial development, and at some point merge back to develop and continue there.
