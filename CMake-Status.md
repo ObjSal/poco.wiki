@@ -46,8 +46,11 @@ The columns have the follwing meenings:
 | Debian Squeeze            | 2.8.9     |
 | Debian Wheezy             | 2.8.9     |
 | Debian Wheezy (Backport)  | 2.8.11.1  |
+| Debian Jessie             | 3.0.2     |
 | Archlinux                 | 3.0.2     |
 | Yocto                     | 2.8.12.2  |
+
+> See: http://pkgs.org/search/cmake
 
 # Related Issues
 
