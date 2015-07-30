@@ -1,6 +1,6 @@
 ### develop branch
 TeamCity build status summary:
-* Ubuntu 12.04 (gcc 4.6.3): ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_linux_ubuntu1204_gcc_64/statusIcon)
+* Ubuntu 14.04 (gcc 4.8): ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_linux_ubuntu1204_gcc_64/statusIcon)
 * OS X Lion (clang): ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_osx_lion_clang/statusIcon)
 * Visual C++ 2013 32-bit: ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_win_vs2013_32/statusIcon)
 * Visual C++ 2013 64-bit: ![Build Status](https://teamcity.appinf.com/app/rest/builds/buildType:poco_develop_win_vs2013_64/statusIcon)
