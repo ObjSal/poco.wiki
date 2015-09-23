@@ -4,7 +4,7 @@
                                     Visual Studio 2010        supported (32 and 64 bit)
                                     Visual Studio 2012        supported (32 and 64 bit)
                                     Visual Studio 2013        supported (32 and 64 bit)
-                                    Cygwin/GCC 4.3.4          experimental  
+                                    Cygwin/GCC 4.9.3          supported (32 and 64 bit)
                                     MinGW/GCC 4.5.0           experimental
     Mac OS X 10.5                   GCC 4.0.1                 supported (32 and 64 bit)
     Mac OS X 10.6-10.10             GCC 4.2.1                 supported (32 and 64 bit)
