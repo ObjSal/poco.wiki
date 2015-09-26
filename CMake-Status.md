@@ -42,13 +42,15 @@ The columns have the follwing meenings:
 |---------------------------|-----------|
 | Ubuntu 12.04 LTS          | 2.8.7     |
 | Ubuntu 14.04 LTS          | 2.8.12.2  |
+| Ubuntu 15.04 LTS          | 3.0.2     |
 | Debian Squzeeze           | 2.8.2     |
 | Debian Squeeze            | 2.8.9     |
 | Debian Wheezy             | 2.8.9     |
 | Debian Wheezy (Backport)  | 2.8.11.1  |
 | Debian Jessie             | 3.0.2     |
-| Archlinux                 | 3.0.2     |
-| Yocto                     | 2.8.12.2  |
+| Fedora 23                 | 3.3.2     |
+| Archlinux                 | 3.3.2     |
+| Yocto                     | 3.2.2     |
 
 > See: http://pkgs.org/search/cmake
 
@@ -63,4 +65,4 @@ The columns have the follwing meenings:
 # TODO
 
 * Add PocoConfig.cmake.in and PocoVersionConfig.cmake.in for support of external libraries (See: https://github.com/Kitware/VTK/blob/master/CMake/VTKConfig.cmake.in)
-* Target 2.8.12 instead of 3.x as the minimal version as this is the most used.
+* ~~Target 2.8.12 instead of 3.x as the minimal version as this is the most used.~~
