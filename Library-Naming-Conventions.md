@@ -1,4 +1,4 @@
-# **WORK IN PRGRESS**
+# **WORK IN PROGRESS**
 **Might not be accurate yet!**
 
 Poco is running on different platforms with different naming conventions for libraries.
