@@ -29,3 +29,4 @@
     QNX 6.4                         GCC 4.3.3                 supported
     VxWorks 5.5.1                   Diab 5.1.2                experimental
     Android 2.3                     NDK r6/GCC 4.4.3          experimental
+    IBM AIX 6/7                     IBM XLC 13.1              experimental
