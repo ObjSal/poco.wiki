@@ -34,3 +34,5 @@ RUN fpm \
   --exclude /usr/bin \
   usr/lib usr/include
 ```
+
+Package is located at /build directory.
