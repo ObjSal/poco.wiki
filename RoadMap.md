@@ -11,6 +11,6 @@ Feature release based on 1.7.x adding Unix domain sockets and Data/PostgreSQL.
 - Alignment with C++11. Will require C++11 compiler.
 - Implement POCO features that duplicate C++11 features in terms of C++11 features.
 
-Since 2.0 will require a C++11 compiler, 1.6.x releases will be maintained for some time in parallel.
+Since 2.0 will require a C++11 compiler, 1.x releases will be maintained for some time in parallel.
 
 See [[POCO 2.0]]
