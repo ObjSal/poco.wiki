@@ -21,7 +21,7 @@ RUN make install DESTDIR=/build/install
 
 RUN fpm \
   -s dir -t deb \
-  -n "poco-dev" \
+  -n "libpoco-dev" \
   -v "1.7.2" \
   -p "/build/NAME_VERSION_ARCH.deb" \
   -C "/build/install" \
@@ -31,8 +31,7 @@ RUN fpm \
   --depends libc6 \
   --depends libstdc++6 \
   --depends libssl-dev \
-  --exclude /usr/bin \
-  usr/lib usr/include
+  usr/lib usr/include usr/bin
 ```
 
 Package is located at /build directory.
