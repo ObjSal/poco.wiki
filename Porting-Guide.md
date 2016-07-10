@@ -142,7 +142,7 @@ There are a few classes that don't follow this scheme of separating the common a
 
 ## XML
 
-For the most part, the XML library does not need porting. However, recent releases of the underlying _expat_ parser have some platform-specific code for obtaining the current time and process ID. This may need porting. The respective code is in the file XML/src/xmlparse.cpp.
+For the most part, the XML library does not need porting. However, recent releases of the underlying _expat_ parser have some platform-specific code for obtaining the current time and process ID. This may need porting. The respective code is in the file XML/src/xmlparse.cpp (functions gather_time_entropy() and generate_hash_secret_salt()).
 
 
 ## Util
@@ -154,5 +154,4 @@ If the target platform does not support the main() function as entry point to th
 ## Net
 
 In the Net library, the header file Net/include/Poco/Net/SocketDefs.h should be extended to include the necessary headers for the target platform. Furthermore, the Poco::Net::SocketImpl, Poco::Net::NetworkInterface, Poco::Net::SocketAddress, Poco::Net::HostEntry, Poco::Net::DNS and Poco::Net::IPAddressImpl classes may need some changes.
-
 
